@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net4.8</TargetFramework>
+		<AzureFunctionsVersion>v1</AzureFunctionsVersion>
+	</PropertyGroup>
+	<ItemGroup>
+		<Compile Remove="Models\API\AccessToken\**" />
+		<EmbeddedResource Remove="Models\API\AccessToken\**" />
+		<None Remove="Models\API\AccessToken\**" />
+	</ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="Dapper" Version="2.1.66" />
+		<PackageReference Include="ImageResizer" Version="4.2.5" />
+		<PackageReference Include="Microsoft.NET.Sdk.Functions" Version="1.0.29" />
+		<PackageReference Include="Newtonsoft.Json" Version="9.0.1" />
+		<PackageReference Include="NReco.VideoConverter" Version="1.1.3" />
+		<PackageReference Include="Svg" Version="3.4.7" />
+		<PackageReference Include="System.Net.Http.Json" Version="9.0.9" />
+	</ItemGroup>
+	<ItemGroup>
+		<Reference Include="Microsoft.CSharp" />
+	</ItemGroup>
+	<ItemGroup>
+		<None Update="host.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="local.settings.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+			<CopyToPublishDirectory>Never</CopyToPublishDirectory>
+		</None>
+	</ItemGroup>
+</Project>

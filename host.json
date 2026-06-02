@@ -1,0 +1,12 @@
+{
+  "functionTimeout": "00:10:00",
+  "logging": {
+    "fileLoggingMode": "always",
+    "logLevel": {
+      "default": "Debug",
+      "Function": "Debug",
+      "Host.Result": "Debug",
+      "Host.Aggregator": "Debug"
+    }
+  }
+}

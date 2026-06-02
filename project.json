@@ -1,0 +1,13 @@
+{
+  "frameworks": {
+    "net46": {
+      "dependencies": {
+        "ImageResizer": "4.2.5",
+        "xabe.ffmpeg": "3.3.0",
+        "xffmpeg.net": "3.3.3",
+        "xFFmpeg.NET": "3.3.3",
+        "NReco.VideoConverter": "1.1.3"
+      }
+    }
+  }
+}
